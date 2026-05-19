@@ -1,6 +1,7 @@
 # 🛡️ Compliance Intelligence Causal Engine
 
 An advanced AI-powered financial surveillance terminal designed to solve "Alert Fatigue" in Anti-Money Laundering (AML) workflows. This prototype goes beyond static dashboards by implementing algorithmic graph traversal and LLM-driven causal reasoning.
+https://jqfystw4wqflzne3uzemnp.streamlit.app/
 
 ## 🚀 The Core Problem
 Traditional AML systems generate thousands of alerts with a **90-95% false-positive rate**, costing institutions billions in human investigation time. This project shifts the paradigm from simple **detection** to automated **causal explanation**.
