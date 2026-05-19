@@ -1,0 +1,6 @@
+sender,receiver,amount,country
+A,B,1000,India
+A,X,90000,Dubai
+X,Y,85000,Singapore
+B,C,500,India
+D,E,200000,Russia
